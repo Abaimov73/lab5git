@@ -1,7 +1,7 @@
 import os.path
 from typing import Optional, Iterator, Dict, List, Any
 
-change = 4
+change = 5
 
 class Person:
     """Базовый класс для наследования"""
